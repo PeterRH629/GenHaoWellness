@@ -19,9 +19,25 @@ const ASSESSMENT_PRICE = 79;
 /* Client reviews for the homepage. The section stays hidden until at least one review is added.
    Add real reviews only, with the client's permission. Example:
    { name: "Mary B.", en: "Quote in English", zh: "中文翻譯（選填）" },            */
-const REVIEWS = [];
+const REVIEWS = [
+  {
+    name: "Lisa",
+    en: "I took classes with Hsi Yen, and the experience has been fantastic. I had previously twisted my ankle, but thanks to his training, I recovered really well and was even able to finish a half marathon! Hsi Yen is super friendly, approachable, and incredibly knowledgeable\u2014from human anatomy and kinetic chains to various training methodologies. I really appreciate how systematic and customized his coaching is, and I am happy with my progress here.",
+    zh: "\u6211\u8ddf Hsi Yen \u4e0a\u8ab2\u7684\u7d93\u9a57\u771f\u7684\u5f88\u68d2\u3002\u4e4b\u524d\u626d\u50b7\u8173\u8e1d\uff0c\u4f46\u5728\u4ed6\u7684\u8a13\u7df4\u4e0b\u6062\u5fa9\u5f97\u5f88\u597d\uff0c\u751a\u81f3\u9084\u8dd1\u5b8c\u4e86\u4e00\u5834\u534a\u7a0b\u99ac\u62c9\u677e\uff01Hsi Yen \u975e\u5e38\u89aa\u5207\u3001\u5bb9\u6613\u6e9d\u901a\uff0c\u800c\u4e14\u77e5\u8b58\u8c50\u5bcc\u2014\u2014\u5f9e\u4eba\u9ad4\u89e3\u5256\u5b78\u3001\u52d5\u529b\u93c8\u5230\u5404\u7a2e\u8a13\u7df4\u65b9\u6cd5\u90fd\u5f88\u719f\u6089\u3002\u6211\u5f88\u559c\u6b61\u4ed6\u6709\u7cfb\u7d71\u53c8\u91cf\u8eab\u8a02\u505a\u7684\u6559\u5b78\u65b9\u5f0f\uff0c\u5c0d\u81ea\u5df1\u7684\u9032\u6b65\u5f88\u6eff\u610f\u3002"
+  },
+  {
+    name: "David Russo",
+    en: "Hsi-Yen is an excellent trainer, I've been training with him for nearly two years now and I couldn't be happier with my results. He creates thoughtful training plans for you to follow both in studio and on your own, and is always very helpful. On top of that, his studio is always clean and well stocked with water and towels.",
+    zh: "Hsi-Yen \u662f\u4e00\u4f4d\u975e\u5e38\u512a\u79c0\u7684\u6559\u7df4\uff0c\u6211\u8ddf\u4ed6\u8a13\u7df4\u5feb\u5169\u5e74\u4e86\uff0c\u5c0d\u6210\u679c\u975e\u5e38\u6eff\u610f\u3002\u4ed6\u6703\u5e6b\u4f60\u898f\u5283\u5b8c\u6574\u7684\u8a13\u7df4\u8a08\u756b\uff0c\u4e0d\u7ba1\u662f\u5728\u5de5\u4f5c\u5ba4\u9084\u662f\u81ea\u5df1\u7df4\u90fd\u9867\u5230\uff0c\u800c\u4e14\u7e3d\u662f\u5f88\u6a02\u65bc\u5e6b\u5fd9\u3002\u5de5\u4f5c\u5ba4\u4e5f\u4e00\u76f4\u4fdd\u6301\u4e7e\u6de8\uff0c\u98f2\u7528\u6c34\u548c\u6bdb\u5dfe\u90fd\u6e96\u5099\u5145\u8db3\u3002"
+  },
+  {
+    name: "Shannon Sharpe",
+    en: "I highly recommend Hsi Yen as a trainer! He has a great deal of experience and a strong understanding of anatomy, which really shows in how he tailors workouts to women's fitness needs and works around injuries. He does a great job balancing safe, effective workouts with goals like building muscle, getting stronger, and losing weight.",
+    zh: "\u6211\u975e\u5e38\u63a8\u85a6 Hsi Yen\uff01\u4ed6\u7d93\u9a57\u8c50\u5bcc\uff0c\u5c0d\u4eba\u9ad4\u89e3\u5256\u5b78\u6709\u6df1\u5165\u7684\u4e86\u89e3\uff0c\u9019\u5728\u4ed6\u5982\u4f55\u4f9d\u7167\u5973\u6027\u7684\u5065\u8eab\u9700\u6c42\u8abf\u6574\u8ab2\u8868\u3001\u4e26\u9867\u53ca\u50b7\u75c5\u72c0\u6cc1\u4e0a\u5c55\u73fe\u5f97\u5f88\u6e05\u695a\u3002\u4ed6\u5f88\u64c5\u9577\u5728\u5b89\u5168\u6709\u6548\u7684\u8a13\u7df4\uff0c\u8207\u589e\u808c\u3001\u589e\u5f37\u808c\u529b\u3001\u6e1b\u91cd\u7b49\u76ee\u6a19\u4e4b\u9593\u53d6\u5f97\u5e73\u8861\u3002"
+  }
+];
 /* Paste the Google review link here once the Business Profile is public, e.g. "https://g.page/r/xxxx" */
-const GOOGLE_REVIEWS_URL = "";
+const GOOGLE_REVIEWS_URL = "https://www.google.com/maps/place/GenHao+Wellness/@47.572816,-122.3703436,17z";
 const HOURS_RAW = [
   { key: 0, hours: "HOME" },
   { key: 1, hours: "13:00–21:00" },
